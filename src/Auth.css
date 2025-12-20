@@ -1,0 +1,68 @@
+.auth-container {
+  padding: 3rem;
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 450px;
+  margin: 4rem auto;
+  text-align: center;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-lg);
+  background-color: var(--card-background);
+}
+
+.auth-container h2 {
+  margin-bottom: 2rem;
+  color: var(--secondary-color);
+  font-size: 2rem;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: #f9f9f9;
+}
+
+.auth-input:focus {
+  border-color: var(--sdsu-red);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(166, 25, 46, 0.1);
+  background-color: white;
+}
+
+.auth-buttons {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.toggle-auth-mode {
+  background: transparent;
+  border: none;
+  color: var(--sdsu-red);
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.toggle-auth-mode:hover {
+  color: var(--sdsu-black);
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  border-radius: var(--border-radius);
+  background-color: rgba(166, 25, 46, 0.1);
+  color: var(--sdsu-red);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
